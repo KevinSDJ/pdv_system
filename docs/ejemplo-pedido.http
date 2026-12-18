@@ -1,0 +1,23 @@
+### Health
+GET http://localhost:8080/api/health
+
+### Productos activos
+GET http://localhost:8080/api/products
+
+### Crear pedido (teléfono / tablet)
+POST http://localhost:8080/api/orders
+Content-Type: application/json
+
+{
+  "source": "PHONE",
+  "tableNumber": "7",
+  "notes": "Cliente en terraza",
+  "items": [
+    { "productId": 1, "quantity": 1, "notes": "sem cebola" },
+    { "productId": 2, "quantity": 1 },
+    { "productId": 3, "quantity": 2 }
+  ]
+}
+
+### Pedidos recientes
+GET http://localhost:8080/api/orders/recent?limit=10
